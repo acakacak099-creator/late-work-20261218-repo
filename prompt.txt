@@ -1,0 +1,1 @@
+Build a fresh entry for the free make.fun bounty "One Line: The Funniest Excuse for Being Late to Work": read the kit RULES.txt first, verify it is free and open, write original code that outputs the entry, test it, and commit locally.
